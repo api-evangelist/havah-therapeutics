@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HavaH Therapeutics is a biotech company focused on developing androgen-based therapies for breast disease, leveraging the innate breast‑tissue‑specific hormone and immune interface. Based in Longmont, Colorado, the company aims to create innovative treatments that address unmet needs in breast cancer care, advancing research and clinical development to bring novel therapeutic options to patients.
+HavaH Therapeutics develops androgen‑based therapies aimed at preventing and treating breast cancer, including hormone‑refractory ER+ disease and ductal carcinoma in situ (DCIS). The company leverages targeted hormonal modulation to reduce side effects and avoid invasive surgeries, offering a subcutaneous extended‑release pellet combining testosterone and anastrozole. Their approach is supported by clinical data showing reductions in mammographic breast density and improved patient compliance.
 
-**Areas:** Biotechnology · Breast Cancer · Therapeutics · Androgen Therapy · Colorado
+**Areas:** Biotechnology · Therapeutics · Breast Cancer · Hormone Therapy · Clinical Trials
 
 ## HavaH Therapeutics on APIs.io
 
 Everything profiled for HavaH Therapeutics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/havah-therapeutics/](https://apis.io/providers/havah-therapeutics/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [HavaH Therapeutics API](https://apis.io/apis/havah-therapeutics/havah-therapeutics-api/) — Public website provides company information but no machine‑readable API specifications were found.
 
 ### Published properties
 
@@ -94,25 +90,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 3.1** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 2.6** — minimal · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 53.6 |
+| Discoverability | 44.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -136,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/havah-therapeutics/](https://apis.io/providers/havah-therapeutics/).
 
